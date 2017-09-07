@@ -7,5 +7,6 @@ Below is a list of suggested technologies to have installed on your local enviro
 
 Below are some recommended Docker images to start with.
 
-- [ ] Running a private [IPFS](https://ipfs.io/) Cluster: `docker pull ipfs/ipfs-cluster`
+- [ ] Running a private [IPFS](https://ipfs.io/) Cluster
+      `docker pull ipfs/ipfs-cluster`
 - [ ] [Ethereum Go Client](https://geth.ethereum.org/) the official golang implementation of the Ethereum protocol: `docker pull ethereum/client-go`
